@@ -33,5 +33,5 @@ Soy una **desarrolladora de software en formación** y **médica veterinaria**, 
 
 ## 📫 Contacto
 
-* **LinkedIn:** [isabella-orellana-jaque-83b717400](https://www.linkedin.com/in/isabella-orellana-jaque-83b717400)
+* **LinkedIn:** [isabella-orellana](https://www.linkedin.com/in/isabella-orellana)
 * **Email:** [isa.orellanaj@gmail.com](mailto:isa.orellanaj@gmail.com)
